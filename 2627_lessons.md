@@ -83,3 +83,15 @@
   - přidáváme draka jako hlavního nepřítele
   - vítězná finální obrazovka
 - ukazujeme si pohádkový program na příště
+
+## 20.11.2026
+
+- programujeme microbit
+  - vypisujeme obrázky na základě zmáčknutého tlačítka
+  - experimentujeme se zvukem
+    - melodie
+    - proměnlivá frekvence zvuku v závislosti na čase
+  - programujeme kostku
+
+- příště
+  - další srandy s microbitem
