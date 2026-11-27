@@ -95,3 +95,13 @@
 
 - příště
   - další srandy s microbitem
+
+## 27.11.2026
+
+- řešíme hádanky v umíme informatiku
+  - plošinovka
+  - želví grafika
+  - robotanik
+  - stavitel
+
+- hra na konec: size it up!
