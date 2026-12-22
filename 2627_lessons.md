@@ -105,3 +105,32 @@
   - stavitel
 
 - hra na konec: size it up!
+
+## 11.12.2026
+
+- suplovaná hodina
+  - práce na vlastních projektech
+
+## 18.12.2026
+
+- práce na vlastních projektech ve Scratchi
+
+- společně: práce s klony
+  - tvorba nového klona
+  - program pro klona
+  - smazání klona
+- Dan: naruto
+  - házení projektilů na nepřítele
+  - počítadlo životů nepřítele
+  - nepřítel běžící za hráčem
+- Pepa: hra obranu základny
+  - tvorba zakázané zóny, kam se nepřátelé nesmí dostat
+  - tři nepřátelé útočící na hráče
+  - životy hráče
+
+
+- příště
+  - zopakovat klony
+  - Pepa
+    - opravit provázanost postavičky a střely (správně klonovat)
+    - nahradit nepřátele za klony
